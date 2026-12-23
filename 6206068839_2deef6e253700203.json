@@ -1,0 +1,35 @@
+{
+  "phone": "6206068839",
+  "user_id": "11393",
+  "name": "Aanand Kumar",
+  "email": "aanandkumar0960@gmail.com",
+  "device_id": "2deef6e253700203",
+  "devicetoken": "GGZGK61vp46Uf02Br6ibe7:APA91b7tWber5kBeBvQsXz_7l0GSMDZM9qtsS2aUGIfOog8S9usfhuNOX4QFEt2VaZGGmor20BeT5tU30FPXin3eCtrSl7hgQAjBbdTU8TDpuCfNIruFpkzQrwtnlrcx_UtihFlv6XEk",
+  "jwt_id": "11393",
+  "jwt_timestamp": 1797865224,
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjExMzkzIiwidGltZXN0YW1wIjoxNzk3ODY1MjI0LCJpdl92ZXIiOjcsInNlc3Npb24iOiJleUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpJVXpJMU5pSjkuZXlKcFpDSTZJakV4TXpreklpd2laVzFoYVd3aU9pSmhZVzVoYm1ScmRXMWhjakE1TmpCQVoyMWhhV3d1WTI5dElpd2libUZ0WlNJNklrRmhibUZ1WkNCTGRXMWhjaUlzSW5SbGJtRnVkRlI1Y0dVaU9pSjFjMlZ5SWl3aWRHVnVZVzUwVG1GdFpTSTZJbXB5YzIxaGJuUnlZVjlrWWlJc0luUmxibUZ1ZEVsa0lqb2lJaXdpWkdsemNHOXpZV0pzWlNJNlptRnNjMlY5LjVHV0hjcEoxNDkyanIwU0F2d1FIdGd6Q1lGbnFaNXpFa3o0TWd2RW1ucHMifQ.RIAUJ8XeOm-pkfEGr3IELKhKU6QEKnET5RpO7R7LiDc",
+  "full_response": {
+    "status": 200,
+    "message": "OTP is Valid",
+    "data": "",
+    "user": {
+      "userid": "11393",
+      "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjExMzkzIiwidGltZXN0YW1wIjoxNzk3ODY1MjI0LCJpdl92ZXIiOjcsInNlc3Npb24iOiJleUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpJVXpJMU5pSjkuZXlKcFpDSTZJakV4TXpreklpd2laVzFoYVd3aU9pSmhZVzVoYm1ScmRXMWhjakE1TmpCQVoyMWhhV3d1WTI5dElpd2libUZ0WlNJNklrRmhibUZ1WkNCTGRXMWhjaUlzSW5SbGJtRnVkRlI1Y0dVaU9pSjFjMlZ5SWl3aWRHVnVZVzUwVG1GdFpTSTZJbXB5YzIxaGJuUnlZVjlrWWlJc0luUmxibUZ1ZEVsa0lqb2lJaXdpWkdsemNHOXpZV0pzWlNJNlptRnNjMlY5LjVHV0hjcEoxNDkyanIwU0F2d1FIdGd6Q1lGbnFaNXpFa3o0TWd2RW1ucHMifQ.RIAUJ8XeOm-pkfEGr3IELKhKU6QEKnET5RpO7R7LiDc",
+      "email": "aanandkumar0960@gmail.com",
+      "phone": "6206068839",
+      "info_1": "",
+      "info_2": "",
+      "name": "Aanand Kumar",
+      "username": "0shFT4",
+      "is_blank": false,
+      "state": "",
+      "app_category": "",
+      "aadhar_status": "0",
+      "report_url": "hO9QW8fuFa9hV2bvPGoEfAGek3PTou5U1w0ufDOpMsGvaIGi8HsdUwN2OTt61jJSVu/+NVRR3y4A9VloRiqb7ExJ2QY9ajvsDsqJQA+BuyQMtR3R8tXwDNI+8ddNw/VU:ZmVkY2JhOTg3NjU0MzIxMA==",
+      "cd": "a7WAJQxAQRr9yZcZzcCGQQ==:ZmVkY2JhOTg3NjU0MzIxMA==",
+      "is_tester": false,
+      "is_paid_user": "0"
+    }
+  },
+  "dumped_at": "2026-12-21T20:30:24"
+}
